@@ -3,5 +3,5 @@
 
 - Fetches a joke from an API everyday and edits this README
 
-**Why did the web developer walk out of a resturant in disgust?**
-*The seating was laid out in tables.*
+**Hey baby I wish your name was asynchronous...**
+*... so you'd give me a callback.*
